@@ -1,0 +1,62 @@
+Executive Summary
+
+Security assessment was performed using Nmap, OWASP ZAP, Burp Suite, Wireshark.
+Findings showed outdated software, weak authentication, SQLi, XSS, open ports, and no WAF.
+
+ Objectives
+
+Identify open ports & services.
+
+Detect misconfigurations & outdated components.
+
+Test for XSS, SQL Injection, CSRF.
+
+Evaluate response to simulated attacks.
+
+🛠️ Methodology
+
+Reconnaissance: Nmap scanning
+
+Web App Testing: ZAP & Burp Suite
+
+Network Analysis: Wireshark
+
+Exploitation: Metasploit (POC)
+
+ Findings
+
+Open Ports: 21, 22, 80, 3306
+
+Weak password policy
+
+SQL Injection in DVWA login
+
+XSS in input fields
+
+No WAF configured
+
+️⃣ Vulnerability Report
+Vulnerability	Severity	Impact	Recommendation
+SQL Injection	Critical	DB Access	Parameterized queries
+Weak Password	High	Brute-force	Strong policy + MFA
+XSS	High	Hijacking	Input sanitization
+Open Ports	Medium	Exploitation	Restrict via firewall
+Outdated Apache	Medium	DoS/Privilege Escalation	Update version
+
+Risk Rating: Critical: 1 | High: 2 | Medium: 2 | Low: 0
+
+️⃣ Incident Response Report
+
+Incident: Simulated SQL Injection Attack
+
+Detection: Suspicious queries in logs
+
+Analysis: Malicious payload confirmed
+
+Containment: Blocked IP, applied WAF rule
+
+Eradication: Patched queries
+
+Recovery: Restored DB backup
+
+Post-Incident: Developer training
